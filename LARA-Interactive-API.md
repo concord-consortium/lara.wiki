@@ -1,7 +1,3 @@
-Table of contents:
-
-[TOC]
-
 ## Startup and Initialization
 
 LARA interactive iframes communicate by using [iFramePhone](https://github.com/concord-consortium/iframe-phone) through three scripts loaded by the server in the browser:  [iframe-saver.coffee](https://github.com/concord-consortium/LARA/blob/master/app/assets/javascripts/iframe-saver.coffee),
